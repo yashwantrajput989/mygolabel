@@ -59,6 +59,7 @@ export default {
         },
         glow: {
           primary: "hsl(var(--glow-primary))",
+          secondary: "hsl(var(--glow-secondary))",
         },
         surface: {
           glass: "hsl(var(--surface-glass))",
@@ -70,6 +71,9 @@ export default {
         },
         success: "hsl(var(--success))",
         warning: "hsl(var(--warning))",
+        teal: {
+          DEFAULT: "hsl(var(--accent-teal))",
+        },
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
