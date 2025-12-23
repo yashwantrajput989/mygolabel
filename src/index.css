@@ -6,46 +6,46 @@
 
 @layer base {
   :root {
-    /* Mygo Brand Colors */
-    /* #1B2426 Gunmetal - dark background */
-    --background: 195 17% 13%;
-    /* #F2F8F8 Anti-flash white */
-    --foreground: 180 33% 96%;
+    /* Mygo Brand Colors - Light Theme */
+    /* #F2F8F8 Anti-flash white - bright background */
+    --background: 180 33% 96%;
+    /* #1B2426 Gunmetal - dark text */
+    --foreground: 195 17% 13%;
 
-    /* #26464C Dark slate grey */
-    --card: 190 32% 22%;
-    --card-foreground: 180 33% 96%;
+    /* #E4F1F1 Azure web - cards */
+    --card: 180 32% 92%;
+    --card-foreground: 195 17% 13%;
 
-    /* #034354 Midnight green */
-    --popover: 193 93% 17%;
-    --popover-foreground: 180 33% 96%;
+    /* #D1E5E5 Azure - popover */
+    --popover: 180 29% 92%;
+    --popover-foreground: 195 17% 13%;
 
     /* #FF682C Giants orange - primary accent */
     --primary: 17 100% 59%;
-    /* #1B2426 Gunmetal */
-    --primary-foreground: 195 17% 13%;
+    /* White text on orange */
+    --primary-foreground: 180 33% 98%;
 
-    /* #26464C Dark slate grey */
-    --secondary: 190 32% 22%;
     /* #D1E5E5 Azure */
-    --secondary-foreground: 180 29% 86%;
+    --secondary: 180 29% 86%;
+    /* #26464C Dark slate grey */
+    --secondary-foreground: 190 32% 22%;
 
-    /* #034354 Midnight green */
-    --muted: 193 93% 17%;
-    /* #D1E5E5 Azure at 60% */
-    --muted-foreground: 180 20% 60%;
-
-    /* #034354 Midnight green */
-    --accent: 193 93% 17%;
     /* #E4F1F1 Azure web */
-    --accent-foreground: 180 32% 92%;
+    --muted: 180 32% 92%;
+    /* #26464C Dark slate grey at 60% */
+    --muted-foreground: 190 25% 40%;
+
+    /* #D1E5E5 Azure */
+    --accent: 180 29% 86%;
+    /* #034354 Midnight green */
+    --accent-foreground: 193 93% 17%;
 
     --destructive: 0 70% 50%;
-    --destructive-foreground: 180 33% 96%;
+    --destructive-foreground: 180 33% 98%;
 
-    /* #26464C Dark slate grey */
-    --border: 190 32% 28%;
-    --input: 190 32% 22%;
+    /* #D1E5E5 Azure - borders */
+    --border: 180 25% 80%;
+    --input: 180 29% 90%;
     /* #FF682C Giants orange */
     --ring: 17 100% 59%;
 
@@ -54,31 +54,31 @@
     /* Custom tokens - Mygo themed */
     --glow-primary: 17 100% 59%;
     --glow-secondary: 193 93% 40%;
-    /* #034354 Midnight green */
-    --surface-glass: 193 93% 17%;
-    /* #26464C Dark slate grey */
-    --surface-elevated: 190 32% 22%;
-    /* #F2F8F8 Anti-flash white */
-    --text-bright: 180 33% 96%;
-    --text-dim: 180 20% 50%;
+    /* #E4F1F1 Azure web */
+    --surface-glass: 180 32% 94%;
+    /* #D1E5E5 Azure */
+    --surface-elevated: 180 29% 90%;
+    /* #1B2426 Gunmetal */
+    --text-bright: 195 17% 13%;
+    --text-dim: 190 20% 45%;
     /* #FF682C Giants orange */
     --accent-warm: 17 100% 59%;
-    /* #034354 teal variant */
+    /* #034354 Midnight green */
     --accent-teal: 193 93% 25%;
-    --success: 160 70% 40%;
-    --warning: 40 90% 55%;
+    --success: 160 70% 35%;
+    --warning: 40 90% 45%;
 
-    /* #1B2426 Gunmetal */
-    --sidebar-background: 195 17% 13%;
-    /* #D1E5E5 Azure */
-    --sidebar-foreground: 180 29% 86%;
+    /* #F2F8F8 Anti-flash white */
+    --sidebar-background: 180 33% 96%;
+    /* #26464C Dark slate grey */
+    --sidebar-foreground: 190 32% 22%;
     /* #FF682C Giants orange */
     --sidebar-primary: 17 100% 59%;
-    --sidebar-primary-foreground: 195 17% 13%;
-    /* #034354 Midnight green */
-    --sidebar-accent: 193 93% 17%;
-    --sidebar-accent-foreground: 180 29% 86%;
-    --sidebar-border: 190 32% 28%;
+    --sidebar-primary-foreground: 180 33% 98%;
+    /* #E4F1F1 Azure web */
+    --sidebar-accent: 180 32% 92%;
+    --sidebar-accent-foreground: 190 32% 22%;
+    --sidebar-border: 180 25% 80%;
     --sidebar-ring: 17 100% 59%;
   }
 
