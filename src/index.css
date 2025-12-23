@@ -6,60 +6,85 @@
 
 @layer base {
   :root {
-    --background: 220 20% 7%;
-    --foreground: 210 20% 95%;
+    /* Mygo Brand Colors */
+    /* #1B2426 Gunmetal - dark background */
+    --background: 195 17% 13%;
+    /* #F2F8F8 Anti-flash white */
+    --foreground: 180 33% 96%;
 
-    --card: 220 20% 10%;
-    --card-foreground: 210 20% 95%;
+    /* #26464C Dark slate grey */
+    --card: 190 32% 22%;
+    --card-foreground: 180 33% 96%;
 
-    --popover: 220 20% 10%;
-    --popover-foreground: 210 20% 95%;
+    /* #034354 Midnight green */
+    --popover: 193 93% 17%;
+    --popover-foreground: 180 33% 96%;
 
-    --primary: 175 80% 50%;
-    --primary-foreground: 220 20% 7%;
+    /* #FF682C Giants orange - primary accent */
+    --primary: 17 100% 59%;
+    /* #1B2426 Gunmetal */
+    --primary-foreground: 195 17% 13%;
 
-    --secondary: 220 15% 18%;
-    --secondary-foreground: 210 20% 85%;
+    /* #26464C Dark slate grey */
+    --secondary: 190 32% 22%;
+    /* #D1E5E5 Azure */
+    --secondary-foreground: 180 29% 86%;
 
-    --muted: 220 15% 15%;
-    --muted-foreground: 215 15% 55%;
+    /* #034354 Midnight green */
+    --muted: 193 93% 17%;
+    /* #D1E5E5 Azure at 60% */
+    --muted-foreground: 180 20% 60%;
 
-    --accent: 175 80% 50%;
-    --accent-foreground: 220 20% 7%;
+    /* #034354 Midnight green */
+    --accent: 193 93% 17%;
+    /* #E4F1F1 Azure web */
+    --accent-foreground: 180 32% 92%;
 
     --destructive: 0 70% 50%;
-    --destructive-foreground: 210 20% 95%;
+    --destructive-foreground: 180 33% 96%;
 
-    --border: 220 15% 20%;
-    --input: 220 15% 18%;
-    --ring: 175 80% 50%;
+    /* #26464C Dark slate grey */
+    --border: 190 32% 28%;
+    --input: 190 32% 22%;
+    /* #FF682C Giants orange */
+    --ring: 17 100% 59%;
 
     --radius: 0.75rem;
 
-    /* Custom tokens */
-    --glow-primary: 175 80% 50%;
-    --surface-glass: 220 20% 12%;
-    --surface-elevated: 220 18% 14%;
-    --text-bright: 0 0% 100%;
-    --text-dim: 215 15% 45%;
-    --accent-warm: 35 90% 55%;
-    --accent-purple: 265 70% 60%;
-    --success: 145 70% 45%;
-    --warning: 35 90% 55%;
+    /* Custom tokens - Mygo themed */
+    --glow-primary: 17 100% 59%;
+    --glow-secondary: 193 93% 40%;
+    /* #034354 Midnight green */
+    --surface-glass: 193 93% 17%;
+    /* #26464C Dark slate grey */
+    --surface-elevated: 190 32% 22%;
+    /* #F2F8F8 Anti-flash white */
+    --text-bright: 180 33% 96%;
+    --text-dim: 180 20% 50%;
+    /* #FF682C Giants orange */
+    --accent-warm: 17 100% 59%;
+    /* #034354 teal variant */
+    --accent-teal: 193 93% 25%;
+    --success: 160 70% 40%;
+    --warning: 40 90% 55%;
 
-    --sidebar-background: 220 20% 7%;
-    --sidebar-foreground: 210 20% 85%;
-    --sidebar-primary: 175 80% 50%;
-    --sidebar-primary-foreground: 220 20% 7%;
-    --sidebar-accent: 220 15% 15%;
-    --sidebar-accent-foreground: 210 20% 85%;
-    --sidebar-border: 220 15% 20%;
-    --sidebar-ring: 175 80% 50%;
+    /* #1B2426 Gunmetal */
+    --sidebar-background: 195 17% 13%;
+    /* #D1E5E5 Azure */
+    --sidebar-foreground: 180 29% 86%;
+    /* #FF682C Giants orange */
+    --sidebar-primary: 17 100% 59%;
+    --sidebar-primary-foreground: 195 17% 13%;
+    /* #034354 Midnight green */
+    --sidebar-accent: 193 93% 17%;
+    --sidebar-accent-foreground: 180 29% 86%;
+    --sidebar-border: 190 32% 28%;
+    --sidebar-ring: 17 100% 59%;
   }
 
   .dark {
-    --background: 220 20% 7%;
-    --foreground: 210 20% 95%;
+    --background: 195 17% 13%;
+    --foreground: 180 33% 96%;
   }
 }
 
@@ -101,7 +126,14 @@
   }
 
   .gradient-text {
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent-purple)));
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent-teal)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-text-warm {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(40, 100%, 60%));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -117,7 +149,7 @@
     inset: 0;
     padding: 1px;
     border-radius: inherit;
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent-purple)));
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent-teal)));
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
