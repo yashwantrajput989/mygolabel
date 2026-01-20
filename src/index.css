@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,85 +6,80 @@
 
 @layer base {
   :root {
-    /* Mygo Brand Colors - Light Theme */
-    /* #F2F8F8 Anti-flash white - bright background */
-    --background: 180 33% 96%;
-    /* #1B2426 Gunmetal - dark text */
-    --foreground: 195 17% 13%;
+    /* SAP Fiori Horizon Theme - Light */
+    /* Shell/Background */
+    --background: 210 20% 98%;
+    --foreground: 214 27% 20%;
 
-    /* #E4F1F1 Azure web - cards */
-    --card: 180 32% 92%;
-    --card-foreground: 195 17% 13%;
+    /* Cards - white cards on light gray bg */
+    --card: 0 0% 100%;
+    --card-foreground: 214 27% 20%;
 
-    /* #D1E5E5 Azure - popover */
-    --popover: 180 29% 92%;
-    --popover-foreground: 195 17% 13%;
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 27% 20%;
 
-    /* #FF682C Giants orange - primary accent */
-    --primary: 17 100% 59%;
-    /* White text on orange */
-    --primary-foreground: 180 33% 98%;
+    /* Fiori Blue - primary brand */
+    --primary: 214 100% 48%;
+    --primary-foreground: 0 0% 100%;
 
-    /* #D1E5E5 Azure */
-    --secondary: 180 29% 86%;
-    /* #26464C Dark slate grey */
-    --secondary-foreground: 190 32% 22%;
+    /* Neutral/Secondary */
+    --secondary: 210 16% 93%;
+    --secondary-foreground: 214 27% 30%;
 
-    /* #E4F1F1 Azure web */
-    --muted: 180 32% 92%;
-    /* #26464C Dark slate grey at 60% */
-    --muted-foreground: 190 25% 40%;
+    /* Muted/Subtle */
+    --muted: 210 16% 96%;
+    --muted-foreground: 214 15% 50%;
 
-    /* #D1E5E5 Azure */
-    --accent: 180 29% 86%;
-    /* #034354 Midnight green */
-    --accent-foreground: 193 93% 17%;
+    /* Accent - Fiori teal */
+    --accent: 187 71% 43%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 70% 50%;
-    --destructive-foreground: 180 33% 98%;
+    /* Semantic colors */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 145 63% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 214 27% 20%;
+    --info: 214 100% 48%;
+    --info-foreground: 0 0% 100%;
 
-    /* #D1E5E5 Azure - borders */
-    --border: 180 25% 80%;
-    --input: 180 29% 90%;
-    /* #FF682C Giants orange */
-    --ring: 17 100% 59%;
+    /* Borders & Input */
+    --border: 214 20% 85%;
+    --input: 214 20% 90%;
+    --ring: 214 100% 48%;
 
-    --radius: 0.75rem;
+    /* Fiori radius - more subtle */
+    --radius: 0.5rem;
 
-    /* Custom tokens - Mygo themed */
-    --glow-primary: 17 100% 59%;
-    --glow-secondary: 193 93% 40%;
-    /* #E4F1F1 Azure web */
-    --surface-glass: 180 32% 94%;
-    /* #D1E5E5 Azure */
-    --surface-elevated: 180 29% 90%;
-    /* #1B2426 Gunmetal */
-    --text-bright: 195 17% 13%;
-    --text-dim: 190 20% 45%;
-    /* #FF682C Giants orange */
-    --accent-warm: 17 100% 59%;
-    /* #034354 Midnight green */
-    --accent-teal: 193 93% 25%;
-    --success: 160 70% 35%;
-    --warning: 40 90% 45%;
+    /* Fiori Shell Header */
+    --shell: 214 27% 20%;
+    --shell-foreground: 0 0% 100%;
 
-    /* #F2F8F8 Anti-flash white */
-    --sidebar-background: 180 33% 96%;
-    /* #26464C Dark slate grey */
-    --sidebar-foreground: 190 32% 22%;
-    /* #FF682C Giants orange */
-    --sidebar-primary: 17 100% 59%;
-    --sidebar-primary-foreground: 180 33% 98%;
-    /* #E4F1F1 Azure web */
-    --sidebar-accent: 180 32% 92%;
-    --sidebar-accent-foreground: 190 32% 22%;
-    --sidebar-border: 180 25% 80%;
-    --sidebar-ring: 17 100% 59%;
-  }
+    /* Custom Fiori tokens */
+    --fiori-blue: 214 100% 48%;
+    --fiori-blue-light: 214 100% 95%;
+    --fiori-teal: 187 71% 43%;
+    --fiori-green: 145 63% 42%;
+    --fiori-orange: 27 98% 54%;
+    --fiori-red: 0 72% 51%;
+    --fiori-purple: 271 81% 56%;
+    
+    /* Emphasis backgrounds */
+    --emphasis-1: 214 100% 95%;
+    --emphasis-2: 187 60% 95%;
+    --emphasis-3: 145 60% 95%;
 
-  .dark {
-    --background: 195 17% 13%;
-    --foreground: 180 33% 96%;
+    /* Sidebar - Fiori styled */
+    --sidebar-background: 214 27% 20%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 214 100% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 214 40% 30%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 214 30% 35%;
+    --sidebar-ring: 214 100% 60%;
   }
 }
 
@@ -95,91 +90,125 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: 'Inter', '72', 'SAP-icons', system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+@layer components {
+  /* Fiori Shell Header */
+  .fiori-shell {
+    @apply bg-[hsl(var(--shell))] text-[hsl(var(--shell-foreground))];
+    height: 44px;
   }
 
-  .font-mono {
-    font-family: 'JetBrains Mono', monospace;
+  /* Fiori Page Header */
+  .fiori-page-header {
+    @apply bg-card border-b border-border px-6 py-4;
+  }
+
+  /* Fiori Object Page Section */
+  .fiori-section {
+    @apply bg-card rounded-lg border border-border shadow-sm;
+  }
+
+  .fiori-section-header {
+    @apply px-4 py-3 border-b border-border font-semibold text-base;
+  }
+
+  .fiori-section-content {
+    @apply p-4;
+  }
+
+  /* Fiori Form */
+  .fiori-form-group {
+    @apply space-y-1.5;
+  }
+
+  .fiori-form-label {
+    @apply text-sm font-medium text-muted-foreground;
+  }
+
+  .fiori-form-field {
+    @apply w-full px-3 py-2 text-sm border border-border rounded-md bg-background;
+    @apply focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary;
+  }
+
+  /* Fiori Tiles */
+  .fiori-tile {
+    @apply bg-card border border-border rounded-lg p-4 cursor-pointer transition-all;
+    @apply hover:shadow-md hover:border-primary/30;
+  }
+
+  .fiori-tile-selected {
+    @apply border-primary bg-[hsl(var(--emphasis-1))] shadow-md;
+  }
+
+  /* Fiori Info Label / Badge */
+  .fiori-badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+  }
+
+  .fiori-badge-info {
+    @apply bg-[hsl(var(--emphasis-1))] text-primary;
+  }
+
+  .fiori-badge-success {
+    @apply bg-[hsl(145,60%,95%)] text-[hsl(var(--success))];
+  }
+
+  .fiori-badge-warning {
+    @apply bg-[hsl(38,90%,95%)] text-[hsl(var(--warning))];
+  }
+
+  .fiori-badge-error {
+    @apply bg-[hsl(0,70%,95%)] text-destructive;
+  }
+
+  /* Fiori Message Strip */
+  .fiori-message-strip {
+    @apply flex items-center gap-2 px-4 py-3 rounded-lg text-sm;
+  }
+
+  .fiori-message-info {
+    @apply bg-[hsl(var(--emphasis-1))] text-primary border border-primary/20;
+  }
+
+  .fiori-message-success {
+    @apply bg-[hsl(145,60%,95%)] text-[hsl(var(--success))] border border-[hsl(var(--success))]/20;
+  }
+
+  /* Fiori Wizard Step */
+  .fiori-wizard-step {
+    @apply flex flex-col items-center relative;
+  }
+
+  .fiori-wizard-connector {
+    @apply h-0.5 flex-1 mx-2 bg-border;
+  }
+
+  .fiori-wizard-connector-active {
+    @apply bg-primary;
+  }
+
+  /* Fiori Object Status */
+  .fiori-status {
+    @apply inline-flex items-center gap-1.5 text-sm;
+  }
+
+  .fiori-status-dot {
+    @apply w-2 h-2 rounded-full;
   }
 }
 
 @layer utilities {
-  .glow-primary {
-    box-shadow: 0 0 30px -5px hsl(var(--glow-primary) / 0.3),
-                0 0 60px -10px hsl(var(--glow-primary) / 0.2);
-  }
-
-  .glow-primary-sm {
-    box-shadow: 0 0 15px -3px hsl(var(--glow-primary) / 0.4);
-  }
-
-  .glass {
-    background: hsl(var(--surface-glass) / 0.8);
-    backdrop-filter: blur(12px);
-    border: 1px solid hsl(var(--border) / 0.5);
-  }
-
-  .glass-strong {
-    background: hsl(var(--surface-elevated) / 0.95);
-    backdrop-filter: blur(20px);
-    border: 1px solid hsl(var(--border));
-  }
-
-  .gradient-text {
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent-teal)));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .gradient-text-warm {
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(40, 100%, 60%));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  .gradient-border {
-    position: relative;
-  }
-
-  .gradient-border::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    padding: 1px;
-    border-radius: inherit;
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent-teal)));
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-  }
-
-  .animate-float {
-    animation: float 6s ease-in-out infinite;
-  }
-
-  .animate-pulse-glow {
-    animation: pulse-glow 2s ease-in-out infinite;
-  }
-
   .animate-fade-in {
-    animation: fade-in 0.5s ease-out forwards;
+    animation: fade-in 0.3s ease-out forwards;
   }
 
   .animate-slide-up {
-    animation: slide-up 0.6s ease-out forwards;
-  }
-
-  @keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
-  }
-
-  @keyframes pulse-glow {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
+    animation: slide-up 0.4s ease-out forwards;
   }
 
   @keyframes fade-in {
@@ -190,7 +219,7 @@
   @keyframes slide-up {
     from { 
       opacity: 0;
-      transform: translateY(20px);
+      transform: translateY(16px);
     }
     to { 
       opacity: 1;

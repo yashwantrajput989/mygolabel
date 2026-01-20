@@ -2,7 +2,7 @@ import { useCallback } from 'react';
 import { useDropzone } from 'react-dropzone';
 import { useWizard } from '@/context/WizardContext';
 import { Button } from '@/components/ui/button';
-import { Upload, FileImage, ArrowRight } from 'lucide-react';
+import { Upload, FileImage, ArrowRight, Info, FileText, Package, Truck } from 'lucide-react';
 
 export function Step1Upload() {
   const { uploadedImage, setUploadedImage, nextStep } = useWizard();
@@ -29,62 +29,96 @@ export function Step1Upload() {
   });
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-[60vh] animate-fade-in">
-      <div className="text-center mb-8">
-        <h2 className="text-3xl font-bold mb-3">
-          <span className="gradient-text">Upload Your Label Template</span>
-        </h2>
-        <p className="text-muted-foreground max-w-md">
-          Start with what you already have. We'll analyze your label and help you make it dynamic.
-        </p>
+    <div className="max-w-4xl mx-auto animate-slide-up">
+      {/* Info Message Strip */}
+      <div className="fiori-message-strip fiori-message-info mb-6">
+        <Info className="w-4 h-4 flex-shrink-0" />
+        <span>Upload an existing label template to get started. We'll help you identify elements and make them dynamic.</span>
       </div>
 
-      <div
-        {...getRootProps()}
-        className={`
-          relative w-full max-w-2xl aspect-video rounded-2xl border-2 border-dashed 
-          transition-all duration-300 cursor-pointer overflow-hidden
-          ${isDragActive 
-            ? 'border-primary bg-primary/10 glow-primary' 
-            : 'border-border hover:border-primary/50 hover:bg-secondary/30'
-          }
-        `}
-      >
-        <input {...getInputProps()} />
-        
-        {uploadedImage ? (
-          <div className="absolute inset-0 flex items-center justify-center p-4">
-            <img
-              src={uploadedImage}
-              alt="Uploaded label"
-              className="max-w-full max-h-full object-contain rounded-lg shadow-2xl"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end justify-center pb-6">
-              <p className="text-sm text-muted-foreground">Click or drag to replace</p>
-            </div>
+      {/* Main Upload Card */}
+      <div className="fiori-section">
+        <div className="fiori-section-header">
+          Upload Label Template
+        </div>
+        <div className="fiori-section-content">
+          <div
+            {...getRootProps()}
+            className={`
+              relative w-full aspect-[16/9] rounded-lg border-2 border-dashed 
+              transition-all duration-200 cursor-pointer
+              ${isDragActive 
+                ? 'border-primary bg-emphasis-1' 
+                : 'border-border hover:border-primary/50 hover:bg-muted/50'
+              }
+            `}
+          >
+            <input {...getInputProps()} />
+            
+            {uploadedImage ? (
+              <div className="absolute inset-0 flex items-center justify-center p-6">
+                <img
+                  src={uploadedImage}
+                  alt="Uploaded label"
+                  className="max-w-full max-h-full object-contain rounded shadow-fiori-md"
+                />
+                <div className="absolute inset-0 bg-foreground/5 opacity-0 hover:opacity-100 transition-opacity flex items-end justify-center pb-4 rounded-lg">
+                  <span className="text-sm text-muted-foreground bg-card px-3 py-1.5 rounded shadow-fiori">
+                    Click or drag to replace
+                  </span>
+                </div>
+              </div>
+            ) : (
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 p-8">
+                <div className="w-16 h-16 rounded-full bg-emphasis-1 flex items-center justify-center">
+                  {isDragActive ? (
+                    <FileImage className="w-8 h-8 text-primary" />
+                  ) : (
+                    <Upload className="w-8 h-8 text-primary" />
+                  )}
+                </div>
+                <div className="text-center">
+                  <p className="text-base font-medium text-foreground mb-1">
+                    {isDragActive ? 'Drop your label here' : 'Drag and drop your label template'}
+                  </p>
+                  <p className="text-sm text-muted-foreground">
+                    or click to browse • PNG, JPEG, PDF supported
+                  </p>
+                </div>
+              </div>
+            )}
           </div>
-        ) : (
-          <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 p-8">
-            <div className="w-20 h-20 rounded-2xl bg-secondary flex items-center justify-center">
-              {isDragActive ? (
-                <FileImage className="w-10 h-10 text-primary animate-pulse" />
-              ) : (
-                <Upload className="w-10 h-10 text-muted-foreground" />
-              )}
-            </div>
-            <div className="text-center">
-              <p className="text-lg font-medium mb-1">
-                {isDragActive ? 'Drop your label here' : 'Drag & drop your label template'}
-              </p>
-              <p className="text-sm text-muted-foreground">
-                Supports PNG, JPEG, and PDF files
-              </p>
-            </div>
-          </div>
-        )}
+        </div>
       </div>
 
-      <div className="mt-8 flex gap-4">
+      {/* Supported Label Types */}
+      <div className="fiori-section mt-6">
+        <div className="fiori-section-header">
+          Supported Label Types
+        </div>
+        <div className="fiori-section-content">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {[
+              { icon: Package, title: 'Delivery Labels', desc: 'Outbound delivery, packing lists' },
+              { icon: FileText, title: 'Pallet Labels', desc: 'SSCC, handling unit labels' },
+              { icon: Truck, title: 'Carrier Labels', desc: 'Shipping, tracking labels' },
+            ].map((type) => (
+              <div key={type.title} className="flex items-start gap-3 p-3 rounded-lg bg-muted/50">
+                <div className="w-10 h-10 rounded-lg bg-emphasis-1 flex items-center justify-center flex-shrink-0">
+                  <type.icon className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <p className="text-sm font-medium text-foreground">{type.title}</p>
+                  <p className="text-xs text-muted-foreground">{type.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Action Bar */}
+      <div className="flex items-center justify-end gap-3 mt-6 pt-4 border-t border-border">
         {uploadedImage && (
           <>
             <Button
@@ -93,20 +127,17 @@ export function Step1Upload() {
             >
               Remove
             </Button>
-            <Button variant="hero" size="lg" onClick={nextStep}>
-              Continue to Identify Elements
-              <ArrowRight className="w-5 h-5" />
+            <Button onClick={nextStep}>
+              Continue
+              <ArrowRight className="w-4 h-4 ml-2" />
             </Button>
           </>
         )}
-      </div>
-
-      <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl">
-        {['Delivery Labels', 'Pallet Labels', 'SSCC Labels'].map((type) => (
-          <div key={type} className="glass rounded-xl p-4 text-center">
-            <p className="text-sm text-muted-foreground">{type}</p>
-          </div>
-        ))}
+        {!uploadedImage && (
+          <p className="text-sm text-muted-foreground">
+            Upload a label to continue
+          </p>
+        )}
       </div>
     </div>
   );
