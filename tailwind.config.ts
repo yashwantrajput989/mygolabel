@@ -7,7 +7,7 @@ export default {
   theme: {
     container: {
       center: true,
-      padding: "2rem",
+      padding: "1rem",
       screens: {
         "2xl": "1400px",
       },
@@ -47,6 +47,36 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        success: {
+          DEFAULT: "hsl(var(--success))",
+          foreground: "hsl(var(--success-foreground))",
+        },
+        warning: {
+          DEFAULT: "hsl(var(--warning))",
+          foreground: "hsl(var(--warning-foreground))",
+        },
+        info: {
+          DEFAULT: "hsl(var(--info))",
+          foreground: "hsl(var(--info-foreground))",
+        },
+        shell: {
+          DEFAULT: "hsl(var(--shell))",
+          foreground: "hsl(var(--shell-foreground))",
+        },
+        fiori: {
+          blue: "hsl(var(--fiori-blue))",
+          "blue-light": "hsl(var(--fiori-blue-light))",
+          teal: "hsl(var(--fiori-teal))",
+          green: "hsl(var(--fiori-green))",
+          orange: "hsl(var(--fiori-orange))",
+          red: "hsl(var(--fiori-red))",
+          purple: "hsl(var(--fiori-purple))",
+        },
+        emphasis: {
+          1: "hsl(var(--emphasis-1))",
+          2: "hsl(var(--emphasis-2))",
+          3: "hsl(var(--emphasis-3))",
+        },
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
@@ -57,32 +87,20 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-        glow: {
-          primary: "hsl(var(--glow-primary))",
-          secondary: "hsl(var(--glow-secondary))",
-        },
-        surface: {
-          glass: "hsl(var(--surface-glass))",
-          elevated: "hsl(var(--surface-elevated))",
-        },
-        text: {
-          bright: "hsl(var(--text-bright))",
-          dim: "hsl(var(--text-dim))",
-        },
-        success: "hsl(var(--success))",
-        warning: "hsl(var(--warning))",
-        teal: {
-          DEFAULT: "hsl(var(--accent-teal))",
-        },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        sans: ['Inter', '72', 'system-ui', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
+      },
+      boxShadow: {
+        'fiori-sm': '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+        'fiori': '0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)',
+        'fiori-md': '0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)',
+        'fiori-lg': '0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)',
       },
       keyframes: {
         "accordion-down": {
