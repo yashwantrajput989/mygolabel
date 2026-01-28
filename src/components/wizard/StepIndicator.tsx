@@ -13,6 +13,7 @@ const steps = [
 ];
 
 export function StepIndicator() {
+  
   const { currentStep, setStep } = useWizard();
 
   return (

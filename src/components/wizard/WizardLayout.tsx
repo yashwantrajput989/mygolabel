@@ -33,6 +33,7 @@ export function WizardLayout() {
     }
   };
 
+  
   return (
     <div className="min-h-screen bg-background flex flex-col">
       {/* Fiori Shell Header */}

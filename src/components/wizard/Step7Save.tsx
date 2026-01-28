@@ -15,6 +15,7 @@ export function Step7Save() {
     }
 
     // Simulate save
+    
     setIsSaved(true);
     toast.success('Label saved successfully!');
   };
